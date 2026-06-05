@@ -63,12 +63,12 @@ mvua/
 │   ├── weather.ts              # WeatherAI API service layer
 │   ├── alerts.ts               # Alert engine (evaluation + storage)
 │   └── email.ts                # Resend email notification service
-└── .env.local                  # Environment variables (not committed)
+└── .env                  # Environment variables (not committed)
 ```
 
 ---
 
-## ⚙️ Setup Instructions
+##  Setup Instructions
 
 ### Prerequisites
 
@@ -142,7 +142,7 @@ WeatherAI will now POST to your app in real time when conditions are met.
 curl -X POST http://localhost:3000/api/webhook/test
 ```
 
-Or click the **⚡Simulate Alert** button on the dashboard.
+Or click the **Simulate Alert** button on the dashboard.
 
 ---
 
@@ -163,7 +163,7 @@ Update `NEXT_PUBLIC_APP_URL` to your live Vercel URL after first deploy.
 
 ---
 
-## 🌐 API Endpoints
+##  API Endpoints
 
 | Method | Endpoint | Description |
 |---|---|---|
@@ -180,7 +180,7 @@ Update `NEXT_PUBLIC_APP_URL` to your live Vercel URL after first deploy.
 
 ---
 
-## 📬 Alert Configuration
+##  Alert Configuration
 
 Alerts are evaluated against live weather data. When a condition is met, an email is sent via Resend.
 
@@ -223,4 +223,4 @@ Built as part of the WeatherAI Engineering Assessment — June 2026
 
 ---
 
-*Mvua — Because weather shouldn't catch you off guard. 🌧️*
+*Mvua — Because weather shouldn't catch you off guard. *
